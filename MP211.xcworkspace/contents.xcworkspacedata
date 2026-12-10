@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <FileRef
+      location = "group:Sources/AppModel.swift">
+   </FileRef>
+   <FileRef
+      location = "group:Sources/BlePrinter.swift">
+   </FileRef>
+   <FileRef
+      location = "group:Sources/MP211PrintApp.swift">
+   </FileRef>
+   <FileRef
+      location = "group:Sources/Raster.swift">
+   </FileRef>
+   <FileRef
+      location = "group:Sources/TemplateStore.swift">
+   </FileRef>
+   <FileRef
+      location = "group:Sources/TicketModel.swift">
+   </FileRef>
+   <FileRef
+      location = "group:Sources/TicketRenderer.swift">
+   </FileRef>
+   <FileRef
+      location = "group:Sources/Views.swift">
+   </FileRef>
+</Workspace>

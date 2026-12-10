@@ -1,0 +1,22 @@
+name: MP211Print
+options:
+  bundleIdPrefix: com.padro
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  MP211Print:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.padro.mp211print
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.9"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: MP211 Print
+        INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: "Se usa Bluetooth para conectarse a la impresora térmica MP211 y enviarle los tickets."
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
